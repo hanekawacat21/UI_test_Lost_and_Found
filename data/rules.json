@@ -1,0 +1,506 @@
+[
+  {
+    "id": "R01",
+    "antecedents": [
+      [
+        "token",
+        "hydro_flask"
+      ]
+    ],
+    "consequents": [
+      [
+        "subtype",
+        "insulated_flask"
+      ],
+      [
+        "material",
+        "metal"
+      ]
+    ],
+    "description": "Infer insulated metal flask from 'hydro_flask'"
+  },
+  {
+    "id": "R02",
+    "antecedents": [
+      [
+        "subtype",
+        "insulated_flask"
+      ],
+      [
+        "material",
+        "metal"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "DRINK_CONTAINER"
+      ]
+    ],
+    "description": "Infer DRINK_CONTAINER from insulated metal flask"
+  },
+  {
+    "id": "R03",
+    "antecedents": [
+      [
+        "token",
+        "thermos"
+      ]
+    ],
+    "consequents": [
+      [
+        "subtype",
+        "insulated_flask"
+      ],
+      [
+        "material",
+        "metal"
+      ]
+    ],
+    "description": "Infer insulated metal flask from 'thermos'"
+  },
+  {
+    "id": "R04",
+    "antecedents": [
+      [
+        "token",
+        "water_bottle"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "DRINK_CONTAINER"
+      ]
+    ],
+    "description": "'water bottle' is a DRINK_CONTAINER"
+  },
+  {
+    "id": "R05",
+    "antecedents": [
+      [
+        "token",
+        "backpack"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "BAG"
+      ]
+    ],
+    "description": "'backpack' is a BAG"
+  },
+  {
+    "id": "R06",
+    "antecedents": [
+      [
+        "token",
+        "bag"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "BAG"
+      ]
+    ],
+    "description": "'bag' is a BAG"
+  },
+  {
+    "id": "R07",
+    "antecedents": [
+      [
+        "token",
+        "wallet"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "WALLET"
+      ]
+    ],
+    "description": "'wallet' is a WALLET"
+  },
+  {
+    "id": "R08",
+    "antecedents": [
+      [
+        "token",
+        "airpods"
+      ]
+    ],
+    "consequents": [
+      [
+        "brand",
+        "apple"
+      ],
+      [
+        "subtype",
+        "earbuds"
+      ]
+    ],
+    "description": "AirPods are Apple earbuds"
+  },
+  {
+    "id": "R09",
+    "antecedents": [
+      [
+        "token",
+        "earbuds"
+      ]
+    ],
+    "consequents": [
+      [
+        "subtype",
+        "earbuds"
+      ]
+    ],
+    "description": "'earbuds' sets subtype earbuds"
+  },
+  {
+    "id": "R10",
+    "antecedents": [
+      [
+        "subtype",
+        "earbuds"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "AUDIO_DEVICE"
+      ]
+    ],
+    "description": "Earbuds are an AUDIO_DEVICE"
+  },
+  {
+    "id": "R11",
+    "antecedents": [
+      [
+        "token",
+        "headphones"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "AUDIO_DEVICE"
+      ]
+    ],
+    "description": "'headphones' are an AUDIO_DEVICE"
+  },
+  {
+    "id": "R12",
+    "antecedents": [
+      [
+        "token",
+        "iphone"
+      ]
+    ],
+    "consequents": [
+      [
+        "brand",
+        "apple"
+      ],
+      [
+        "concept",
+        "PHONE"
+      ]
+    ],
+    "description": "iPhone is an Apple PHONE"
+  },
+  {
+    "id": "R13",
+    "antecedents": [
+      [
+        "token",
+        "phone"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "PHONE"
+      ]
+    ],
+    "description": "'phone' is a PHONE"
+  },
+  {
+    "id": "R14",
+    "antecedents": [
+      [
+        "token",
+        "galaxy"
+      ]
+    ],
+    "consequents": [
+      [
+        "brand",
+        "samsung"
+      ],
+      [
+        "concept",
+        "PHONE"
+      ]
+    ],
+    "description": "Galaxy is a Samsung PHONE"
+  },
+  {
+    "id": "R15",
+    "antecedents": [
+      [
+        "token",
+        "charger"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "POWER_ACCESSORY"
+      ]
+    ],
+    "description": "'charger' is a POWER_ACCESSORY"
+  },
+  {
+    "id": "R16",
+    "antecedents": [
+      [
+        "token",
+        "power_bank"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "POWER_ACCESSORY"
+      ]
+    ],
+    "description": "'power bank' is a POWER_ACCESSORY"
+  },
+  {
+    "id": "R17",
+    "antecedents": [
+      [
+        "token",
+        "student_id"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "ID_CARD"
+      ]
+    ],
+    "description": "'student id' is an ID_CARD"
+  },
+  {
+    "id": "R18",
+    "antecedents": [
+      [
+        "token",
+        "id_card"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "ID_CARD"
+      ]
+    ],
+    "description": "'id card' is an ID_CARD"
+  },
+  {
+    "id": "R19",
+    "antecedents": [
+      [
+        "token",
+        "atm_card"
+      ]
+    ],
+    "consequents": [
+      [
+        "concept",
+        "BANK_CARD"
+      ]
+    ],
+    "description": "'atm card' is a BANK_CARD"
+  },
+  {
+    "id": "R20",
+    "antecedents": [
+      [
+        "token",
+        "black"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "black"
+      ]
+    ],
+    "description": "'black' implies color black"
+  },
+  {
+    "id": "R21",
+    "antecedents": [
+      [
+        "token",
+        "white"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "white"
+      ]
+    ],
+    "description": "'white' implies color white"
+  },
+  {
+    "id": "R22",
+    "antecedents": [
+      [
+        "token",
+        "blue"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "blue"
+      ]
+    ],
+    "description": "'blue' implies color blue"
+  },
+  {
+    "id": "R23",
+    "antecedents": [
+      [
+        "token",
+        "navy"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "blue"
+      ]
+    ],
+    "description": "'navy' implies color blue"
+  },
+  {
+    "id": "R24",
+    "antecedents": [
+      [
+        "token",
+        "red"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "red"
+      ]
+    ],
+    "description": "'red' implies color red"
+  },
+  {
+    "id": "R25",
+    "antecedents": [
+      [
+        "token",
+        "maroon"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "red"
+      ]
+    ],
+    "description": "'maroon' implies color red"
+  },
+  {
+    "id": "R26",
+    "antecedents": [
+      [
+        "token",
+        "gray"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "gray"
+      ]
+    ],
+    "description": "'gray' implies color gray"
+  },
+  {
+    "id": "R27",
+    "antecedents": [
+      [
+        "token",
+        "grey"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "gray"
+      ]
+    ],
+    "description": "'grey' implies color gray"
+  },
+  {
+    "id": "R28",
+    "antecedents": [
+      [
+        "token",
+        "silver"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "silver"
+      ]
+    ],
+    "description": "'silver' implies color silver"
+  },
+  {
+    "id": "R29",
+    "antecedents": [
+      [
+        "token",
+        "pink"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "pink"
+      ]
+    ],
+    "description": "'pink' implies color pink"
+  },
+  {
+    "id": "R30",
+    "antecedents": [
+      [
+        "token",
+        "green"
+      ]
+    ],
+    "consequents": [
+      [
+        "color",
+        "green"
+      ]
+    ],
+    "description": "'green' implies color green"
+  }
+]

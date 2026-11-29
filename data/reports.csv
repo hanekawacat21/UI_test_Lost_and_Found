@@ -1,0 +1,40 @@
+id,domain,date,zone,text
+L001,containers,2026-10-15,csm_building,Lost my matte black hydro flask
+L002,electronics,2026-10-17,library,Lost my iPhone with a blue case
+L003,electronics,2026-10-19,gym,Lost AirPods in a white case
+L004,ids,2026-10-21,admin_building,Lost my student ID on a blue lanyard
+L005,containers,2026-10-23,library,Lost my gray tote bag
+L006,electronics,2026-10-26,engineering_hall,Lost black laptop charger
+L007,unknown,2026-10-28,cafeteria,Lost red wallet near the cafeteria
+L008,containers,2026-10-30,gym,Lost my silver water bottle
+L009,electronics,2026-11-02,library,Lost my Kindle e-reader
+L010,containers,2026-11-03,cafeteria,Lost black bag
+L011,electronics,2026-11-05,dorm_a,Lost my Anker power bank
+L012,electronics,2026-11-05,library,Lost my black AirPods case
+L013,electronics,2026-11-07,dorm_a,Lost my Nintendo Switch
+L014,ids,2026-11-09,admin_building,Lost my passport in a green folder
+F001,containers,2026-10-16,csm_building,Found a black thermos on a bench
+F002,containers,2026-10-16,library,Found a matte black backpack near the library
+F003,electronics,2026-10-18,library,Found iPhone with blue case at the library
+F004,electronics,2026-10-18,library,Found Samsung Galaxy phone with black case
+F005,electronics,2026-10-20,gym,Found wireless earbuds with white charging case
+F006,electronics,2026-10-20,gym,Found white phone charger cable near the gym
+F007,ids,2026-10-22,admin_building,Found student ID card with blue lanyard
+F008,ids,2026-10-22,admin_building,Found ATM card in a blue wallet
+F009,containers,2026-10-24,library,Found grey bag left at the library
+F010,containers,2026-10-24,gym,Found gray backpack at the gym
+F011,electronics,2026-10-27,engineering_hall,Found laptop charger black
+F012,electronics,2026-10-20,engineering_hall,Found black laptop charger
+F013,containers,2026-10-29,cafeteria,Found maroon wallet at the cafeteria
+F014,ids,2026-10-29,library,Found red wallet with student ID inside
+F015,containers,2026-10-31,gym,Found gray metal bottle by the gym
+F016,containers,2026-11-01,cafeteria,Found white tumbler at the cafeteria
+F017,electronics,2026-11-03,library,Found e-reader near the library
+F018,electronics,2026-11-03,library,Found black wired headphones in the library
+F019,containers,2026-11-04,cafeteria,Found black backpack
+F020,containers,2026-11-04,gym,Found black bag near the gym
+F021,electronics,2026-11-06,dorm_a,Found portable charger Anker
+F022,electronics,2026-11-06,dorm_a,Found phone Anker charger cable
+F023,containers,2026-11-06,library,Found small black case for airpods
+F024,electronics,2026-11-08,dorm_a,Found Nintendo charger and cable
+F025,ids,2026-11-09,admin_building,Found student ID card
