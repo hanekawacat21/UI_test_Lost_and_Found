@@ -1,0 +1,5 @@
+make campus zone a drop down
+in lost search bar, do not include IDs
+add a confirmation function 
+add categories + option to add-in site
+make local port more accessible? maybe publish it
